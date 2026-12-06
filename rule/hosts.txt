@@ -1,4 +1,4 @@
-# Update time: 2026-12-06 12:53:50
+# Update time: 2026-12-07 00:42:20
 # Repo URL: https://github.com/fordes123/adg-rule
 
 0.0.0.0 1q2w3.fun
@@ -15,7 +15,6 @@
 0.0.0.0 andlache.com
 0.0.0.0 anybest.pw
 0.0.0.0 api.browsermine.com
-0.0.0.0 api.inwemo.com
 0.0.0.0 api.miner.beeppool.org
 0.0.0.0 as.cfcdist.loan
 0.0.0.0 ashgrrwt.click
@@ -60,11 +59,7 @@
 0.0.0.0 cloud-miner.de
 0.0.0.0 cloud-miner.eu
 0.0.0.0 cloudcdn.gdn
-0.0.0.0 cnhv.co
-0.0.0.0 cnt.statistic.date
-0.0.0.0 coin-have.com
 0.0.0.0 coinblind.com
-0.0.0.0 coinerra.com
 0.0.0.0 coinhiveproxy.com
 0.0.0.0 coinminingonline.com
 0.0.0.0 coinnebula.com
@@ -8541,6 +8536,7 @@
 0.0.0.0 aosldz.com
 0.0.0.0 apconsultantgroup.com
 0.0.0.0 apel3.fr
+0.0.0.0 api.inwemo.com
 0.0.0.0 apoutong.com
 0.0.0.0 app2.letslowbefast.life
 0.0.0.0 appale.fr
@@ -8809,16 +8805,20 @@
 0.0.0.0 cm076410.tw1.ru
 0.0.0.0 cmcre.fr
 0.0.0.0 cndpt.fr
+0.0.0.0 cnhv.co
 0.0.0.0 cnnews.fr
 0.0.0.0 cnrfms.pro
 0.0.0.0 cnt-jrs.com
+0.0.0.0 cnt.statistic.date
 0.0.0.0 codebiogblog.com
 0.0.0.0 codeexplain.com
 0.0.0.0 codegur.com
 0.0.0.0 codelogic.fr
 0.0.0.0 codeotel.com
 0.0.0.0 coderexception.com
+0.0.0.0 coin-have.com
 0.0.0.0 coin-hive.com
+0.0.0.0 coinerra.com
 0.0.0.0 coinhive.com
 0.0.0.0 coinimp.com
 0.0.0.0 coldcertainchannel.com
@@ -21538,7 +21538,6 @@
 0.0.0.0 ytapi1.nagezan.net
 0.0.0.0 static.live.nagezan.net
 0.0.0.0 cdntest.a8tiyu.com
-0.0.0.0 analytics3.dopool.com
 0.0.0.0 analytics3.starschina.com
 0.0.0.0 app.starschina.com
 0.0.0.0 ssp.cibn.starschina.com
@@ -21562,7 +21561,6 @@
 0.0.0.0 delivery.wasu.cn
 0.0.0.0 delivery.maihehd.com
 0.0.0.0 ad.yeshitv.com
-0.0.0.0 agn.aty.cp45.ott.cibntv.net
 0.0.0.0 m.aty.cp45.ott.cibntv.net
 0.0.0.0 mmg.aty.cp45.ott.cibntv.net
 0.0.0.0 agn.aty.snmsohu.aisee.tv
@@ -26020,7 +26018,6 @@
 0.0.0.0 update.bainv.net
 0.0.0.0 url.tudown.com
 0.0.0.0 vn543.com
-0.0.0.0 w2528.com
 0.0.0.0 www.142904.com
 0.0.0.0 www.1933000.com
 0.0.0.0 www.203710.com
