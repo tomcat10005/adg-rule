@@ -1,4 +1,4 @@
-# Update time: 2026-12-30 00:04:39
+# Update time: 2026-12-30 12:11:10
 # Repo URL: https://github.com/fordes123/adg-rule
 
 0.0.0.0 1oavsblobprodcus350.blob.core.windows.net
@@ -20224,6 +20224,7 @@
 0.0.0.0 htracker4.zmzfile.com
 0.0.0.0 htracker5.zmzfile.com
 0.0.0.0 file.apicvn.com
+0.0.0.0 ether-pack.pangolin-sdk-toutiao.com
 0.0.0.0 log-api.pangolin-sdk-toutiao.com
 0.0.0.0 p1-be-endcard.pglstatp-toutiao.com
 0.0.0.0 sf3-be-pack.pglstatp-toutiao.com
@@ -20294,6 +20295,7 @@
 0.0.0.0 impservice.dictapp.youdao.com
 0.0.0.0 log.yex.youdao.com
 0.0.0.0 ydpushserver.youdao.com
+0.0.0.0 api.so.lianmeng.360.cn
 0.0.0.0 cm.lianmeng.360.cn
 0.0.0.0 s.lianmeng.360.cn
 0.0.0.0 s1.stat.lianmeng.360.cn
@@ -20338,6 +20340,7 @@
 0.0.0.0 act.commercial.shouji.360.cn
 0.0.0.0 commercial.shouji.360.cn
 0.0.0.0 huodong.mobilem.360.cn
+0.0.0.0 msg.shouji.360.cn
 0.0.0.0 s.qhupdate.com
 0.0.0.0 hs.qhupdate.com
 0.0.0.0 top.h.qhimg.com
@@ -20429,6 +20432,7 @@
 0.0.0.0 adtrack.ucweb.com
 0.0.0.0 hk.napi.ucweb.com
 0.0.0.0 kwurl.ucweb.com
+0.0.0.0 puds.ucweb.com
 0.0.0.0 rescn.u3.ucweb.com
 0.0.0.0 sea.napi.ucweb.com
 0.0.0.0 uc9.ucweb.com
@@ -20479,6 +20483,7 @@
 0.0.0.0 p.alimama.com
 0.0.0.0 static.alimama.com
 0.0.0.0 t.alimama.com
+0.0.0.0 i.mmcdn.cn
 0.0.0.0 init.phpwind.com
 0.0.0.0 nt.phpwind.com
 0.0.0.0 s.phpwind.com
@@ -20519,6 +20524,7 @@
 0.0.0.0 utop.umengcloud.com
 0.0.0.0 cdn0.mobmore.com
 0.0.0.0 ex.mobmore.com
+0.0.0.0 www.whalecloud.com
 0.0.0.0 cdn.puata.info
 0.0.0.0 ex.puata.info
 0.0.0.0 log.umsns.com
@@ -20547,6 +20553,7 @@
 0.0.0.0 hpd.baidu.com
 0.0.0.0 idm-su.baidu.com
 0.0.0.0 idm.bce.baidu.com
+0.0.0.0 miao.baidu.com
 0.0.0.0 mipengine.baidu.com
 0.0.0.0 mobads-logs.baidu.com
 0.0.0.0 mobads.baidu.com
@@ -20757,6 +20764,7 @@
 0.0.0.0 s73.cnzz.com
 0.0.0.0 s74.cnzz.com
 0.0.0.0 s75.cnzz.com
+0.0.0.0 s76.cnzz.com
 0.0.0.0 s77.cnzz.com
 0.0.0.0 s78.cnzz.com
 0.0.0.0 s79.cnzz.com
@@ -20768,6 +20776,7 @@
 0.0.0.0 s84.cnzz.com
 0.0.0.0 s85.cnzz.com
 0.0.0.0 s86.cnzz.com
+0.0.0.0 s87.cnzz.com
 0.0.0.0 s88.cnzz.com
 0.0.0.0 s89.cnzz.com
 0.0.0.0 s9.cnzz.com
@@ -20787,6 +20796,7 @@
 0.0.0.0 v12.cnzz.com
 0.0.0.0 v13.cnzz.com
 0.0.0.0 v14.cnzz.com
+0.0.0.0 v2.cnzz.com
 0.0.0.0 v3.cnzz.com
 0.0.0.0 v4.cnzz.com
 0.0.0.0 v5.cnzz.com
@@ -20805,6 +20815,7 @@
 0.0.0.0 z4.cnzz.com
 0.0.0.0 z5.cnzz.com
 0.0.0.0 z6.cnzz.com
+0.0.0.0 z7.cnzz.com
 0.0.0.0 z8.cnzz.com
 0.0.0.0 z9.cnzz.com
 0.0.0.0 zs1.cnzz.com
@@ -20843,6 +20854,7 @@
 0.0.0.0 static.googleadsserving.cn
 0.0.0.0 www.googletagmanager.com
 0.0.0.0 www.google-analytics.com
+0.0.0.0 www.googletagservices.com
 0.0.0.0 cm.jd.com
 0.0.0.0 im-x.jd.com
 0.0.0.0 img-x.jd.com
@@ -20953,6 +20965,7 @@
 0.0.0.0 setting.snswin.qq.com
 0.0.0.0 tdc.qq.com
 0.0.0.0 tj.video.qq.com
+0.0.0.0 updatecenter.qq.com
 0.0.0.0 v2.gdt.qq.com
 0.0.0.0 video.ureport.push.qq.com
 0.0.0.0 video.wap.mpush.qq.com
@@ -20988,6 +21001,7 @@
 0.0.0.0 t.gdt.qq.com
 0.0.0.0 v.gdt.qq.com
 0.0.0.0 win.gdt.qq.com
+0.0.0.0 bla.gtimg.com
 0.0.0.0 lb.gtimg.com
 0.0.0.0 pgdt.gtimg.cn
 0.0.0.0 ra.gtimg.com
@@ -21029,10 +21043,13 @@
 0.0.0.0 motu.p4p.sina.com.cn
 0.0.0.0 pfp.sina.com.cn
 0.0.0.0 r.dmp.sina.com.cn
+0.0.0.0 rm.sina.com.cn
 0.0.0.0 sax1.sina.com.cn
 0.0.0.0 sax2.sina.com.cn
 0.0.0.0 sax3.sina.com.cn
 0.0.0.0 sax4.sina.com.cn
+0.0.0.0 sax5.sina.com.cn
+0.0.0.0 sax6.sina.com.cn
 0.0.0.0 sax7.sina.com.cn
 0.0.0.0 sax8.sina.com.cn
 0.0.0.0 sax9.sina.com.cn
@@ -21092,6 +21109,7 @@
 0.0.0.0 game.weibo.cn
 0.0.0.0 gw5.push.mcp.weibo.cn
 0.0.0.0 m.game.weibo.cn
+0.0.0.0 promote.biz.weibo.cn
 0.0.0.0 adm.icast.cn
 0.0.0.0 cast.ra.icast.cn
 0.0.0.0 js.icast.cn
@@ -21161,6 +21179,7 @@
 0.0.0.0 ping.acc.sogou.com
 0.0.0.0 psfq.gou.sogou.com
 0.0.0.0 pv.sogou.com
+0.0.0.0 rd.e.sogou.com
 0.0.0.0 rjgw.theta.sogou.com
 0.0.0.0 rmoeu.mercury.sogou.com
 0.0.0.0 sw.mobile.sogou.com
@@ -21180,6 +21199,7 @@
 0.0.0.0 service.epro.sogou.com
 0.0.0.0 wuliao.epro.sogou.com
 0.0.0.0 ejzr.golden1.sogou.com
+0.0.0.0 jsnp.golden1.sogou.com
 0.0.0.0 pjyu.golden1.sogou.com
 0.0.0.0 bsiet.husky.sogou.com
 0.0.0.0 gxe.husky.sogou.com
@@ -21264,6 +21284,7 @@
 0.0.0.0 activity.m.duiba.com.cn
 0.0.0.0 embedlog.duiba.com.cn
 0.0.0.0 yun.duiba.com.cn
+0.0.0.0 www.duiba.com.cn
 0.0.0.0 api.tatagou.com.cn
 0.0.0.0 log.ttjx.tatagou.com.cn
 0.0.0.0 ttg.cdn.suanzi.cn
@@ -21285,6 +21306,7 @@
 0.0.0.0 www.yhd.com
 0.0.0.0 www.hisense.cn
 0.0.0.0 www.hisense.com
+0.0.0.0 www.baihe.com
 0.0.0.0 www.jiayuan.com
 0.0.0.0 www.haier.com
 0.0.0.0 www.zhongmin.cn
@@ -21309,6 +21331,7 @@
 0.0.0.0 inst.360safe.com
 0.0.0.0 pdown.stat.360safe.com
 0.0.0.0 update.360safe.com
+0.0.0.0 down.360.cn
 0.0.0.0 update.123juzi.net
 0.0.0.0 d.elong.cn
 0.0.0.0 mhuodong.elong.com
@@ -21353,6 +21376,7 @@
 0.0.0.0 d.union.ijinshan.com
 0.0.0.0 dl.union.ijinshan.com
 0.0.0.0 gallery.pandora.xiaomi.com
+0.0.0.0 gvod.aiseejapp.atianqi.com
 0.0.0.0 js.stat.ijinshan.com
 0.0.0.0 rcmd.pop.ijinshan.com
 0.0.0.0 rcv.mobad.ijinshan.com
@@ -21376,6 +21400,7 @@
 0.0.0.0 etl-xlmc-ssl.sandai.net
 0.0.0.0 api.tw06.xlmc.sec.miui.com
 0.0.0.0 etl.xlmc.sec.miui.com
+0.0.0.0 wtradv.market.xiaomi.com
 0.0.0.0 cloudservice12.kingsoft-office-service.com
 0.0.0.0 cloudservice13.kingsoft-office-service.com
 0.0.0.0 cloudservice22.kingsoft-office-service.com
@@ -21424,6 +21449,7 @@
 0.0.0.0 bss.pandora.xiaomi.com
 0.0.0.0 de.pandora.xiaomi.com
 0.0.0.0 dvb.pandora.xiaomi.com
+0.0.0.0 gslb.hpplay.cn
 0.0.0.0 h5.hpplay.com.cn
 0.0.0.0 hotupgrade.hpplay.cn
 0.0.0.0 hpplay.cdn.cibn.cc
@@ -21452,6 +21478,7 @@
 0.0.0.0 novelsns.html5.qq.com
 0.0.0.0 pvstat.html5.qq.com
 0.0.0.0 tpush.html5.qq.com
+0.0.0.0 adsolution.imtt.qq.com
 0.0.0.0 mqqadr.reader.qq.com
 0.0.0.0 news.mpush.qq.com
 0.0.0.0 canvas.gdt.qq.com
@@ -21470,6 +21497,7 @@
 0.0.0.0 adfuri.socdm.com
 0.0.0.0 cast-bid27-j.adtdp.com
 0.0.0.0 n.amoad.com
+0.0.0.0 sp.gmossp-sp.jp
 0.0.0.0 spapi.i-mobile.co.jp
 0.0.0.0 l.betrad.com
 0.0.0.0 c.betrad.com
@@ -21505,7 +21533,9 @@
 0.0.0.0 lives.l.ott.video.qq.com
 0.0.0.0 adm.zookingsoft.com
 0.0.0.0 ytapi1.nagezan.net
+0.0.0.0 static.live.nagezan.net
 0.0.0.0 cdntest.a8tiyu.com
+0.0.0.0 analytics3.dopool.com
 0.0.0.0 analytics3.starschina.com
 0.0.0.0 app.starschina.com
 0.0.0.0 ssp.cibn.starschina.com
@@ -21524,8 +21554,10 @@
 0.0.0.0 ads.wasu.tv
 0.0.0.0 adsystem.wasu.tv
 0.0.0.0 adwasu.wasu.tv
+0.0.0.0 collector.wasu.cn
 0.0.0.0 delivery-pc.wasu.cn
 0.0.0.0 delivery.wasu.cn
+0.0.0.0 delivery.maihehd.com
 0.0.0.0 ad.yeshitv.com
 0.0.0.0 agn.aty.cp45.ott.cibntv.net
 0.0.0.0 m.aty.cp45.ott.cibntv.net
@@ -21643,6 +21675,7 @@
 0.0.0.0 meitubeauty.meitudata.com
 0.0.0.0 dc.meitustat.com
 0.0.0.0 mdc.meitustat.com
+0.0.0.0 rabbit.meitustat.com
 0.0.0.0 adm.myzaker.com
 0.0.0.0 ggs.myzaker.com
 0.0.0.0 push-android.myzaker.com
@@ -21653,6 +21686,7 @@
 0.0.0.0 ad-beta.flipboard.com
 0.0.0.0 api.newad.ifeng.com
 0.0.0.0 ax.ifeng.com
+0.0.0.0 dmpclick.deliver.ifeng.com
 0.0.0.0 dol.deliver.ifeng.com
 0.0.0.0 dolphin.deliver.ifeng.com
 0.0.0.0 err.ifengcloud.ifeng.com
@@ -21669,6 +21703,7 @@
 0.0.0.0 e1.feather.ifeng.com
 0.0.0.0 media.yc.ifeng.com
 0.0.0.0 qcvf.ifeng.com
+0.0.0.0 ztyumn.ifeng.com
 0.0.0.0 sensorsdata.ruguoapp.com
 0.0.0.0 api.itaoxiaoshuo.com
 0.0.0.0 itaoxiaoshuo.com
@@ -21786,6 +21821,7 @@
 0.0.0.0 m.ad.zhangyue.com
 0.0.0.0 push.zhangyue.com
 0.0.0.0 sys.zhangyue.com
+0.0.0.0 ad.51wnl.com
 0.0.0.0 ad-android.51wnl.com
 0.0.0.0 cdn1.lbesec.com
 0.0.0.0 adsp.xunlei.com
@@ -21821,6 +21857,7 @@
 0.0.0.0 c.wkanx.com
 0.0.0.0 c1.wkanx.com
 0.0.0.0 static.wkanx.com
+0.0.0.0 api.ad.xv555.com
 0.0.0.0 adnew.wifi8.com
 0.0.0.0 cmsapi.wifi8.com
 0.0.0.0 wifishow.ggsafe.com
@@ -21847,7 +21884,9 @@
 0.0.0.0 fds.api.moji.com
 0.0.0.0 stat.moji.com
 0.0.0.0 v1.log.moji.com
+0.0.0.0 cdn2.moji002.com
 0.0.0.0 baidu1.weather.com.cn
+0.0.0.0 mc.weather.com.cn
 0.0.0.0 ad.zuimeitianqi.com
 0.0.0.0 bd1.zuimeitianqi.com
 0.0.0.0 bd2.zuimeitianqi.com
@@ -21860,6 +21899,7 @@
 0.0.0.0 playinfo.gomlab.com
 0.0.0.0 promotion.gomlab.com
 0.0.0.0 adimg.daumcdn.net
+0.0.0.0 analytics.ad.daum.net
 0.0.0.0 display.ad.daum.net
 0.0.0.0 track.tiara.daum.net
 0.0.0.0 info.pinyin.sogou.com
@@ -21886,6 +21926,7 @@
 0.0.0.0 img.hywly.com
 0.0.0.0 m.qmlcdlo.cn
 0.0.0.0 qd.easylive.net
+0.0.0.0 acuityplatform.com
 0.0.0.0 api.primecaster.net
 0.0.0.0 api.tr.blismedia.com
 0.0.0.0 b1sync.zemanta.com
@@ -21927,6 +21968,7 @@
 0.0.0.0 sync.adotmob.com
 0.0.0.0 sync.extend.tv
 0.0.0.0 sync.intentiq.com
+0.0.0.0 sync.ipredictive.com
 0.0.0.0 sync.tidaltv.com
 0.0.0.0 token.rubiconproject.com
 0.0.0.0 tracking.m6r.eu
@@ -22002,8 +22044,10 @@
 0.0.0.0 baidua2.cardbaobao.com
 0.0.0.0 b1.0430.com
 0.0.0.0 b2.0430.com
+0.0.0.0 bdjs.guangyuanol.cn
 0.0.0.0 bdjsym.guangyuanol.cn
 0.0.0.0 53m.kuk8.com
+0.0.0.0 53s.kuk8.com
 0.0.0.0 union.duizhuang.com
 0.0.0.0 8131.qizhihaotian.cn
 0.0.0.0 8132.qizhihaotian.cn
@@ -22072,6 +22116,7 @@
 0.0.0.0 h.pcd.autohome.com.cn
 0.0.0.0 pcd.autohome.com.cn
 0.0.0.0 pcmx.autohome.com.cn
+0.0.0.0 public.app.autohome.com.cn
 0.0.0.0 push.app.autohome.com.cn
 0.0.0.0 pvx.autohome.com.cn
 0.0.0.0 rd.autohome.com.cn
@@ -22084,6 +22129,7 @@
 0.0.0.0 pmptrack-autohome.gentags.net
 0.0.0.0 bglog.bitauto.com
 0.0.0.0 g.bitauto.com
+0.0.0.0 gimg.bitauto.com
 0.0.0.0 gstat.bitauto.com
 0.0.0.0 log.bitauto.com
 0.0.0.0 d2.yiche.com
@@ -22154,6 +22200,7 @@
 0.0.0.0 m.rrsdl.com
 0.0.0.0 1.aili.com
 0.0.0.0 2.aili.com
+0.0.0.0 gg8888.cnfol.com
 0.0.0.0 xc.macd.cn
 0.0.0.0 ads.ce.cn
 0.0.0.0 ad.thsi.cn
@@ -22165,6 +22212,7 @@
 0.0.0.0 caixinimg.adsame.com
 0.0.0.0 h01.hxsame.hexun.com
 0.0.0.0 h02.hxsame.hexun.com
+0.0.0.0 h03.hxsame.hexun.com
 0.0.0.0 h04.hxsame.hexun.com
 0.0.0.0 h05.hxsame.hexun.com
 0.0.0.0 h06.hxsame.hexun.com
@@ -22215,12 +22263,16 @@
 0.0.0.0 dev.tg.youxi.com
 0.0.0.0 urchin.5173.com
 0.0.0.0 5y9nfpes.52pk.com
+0.0.0.0 market.52pk.com
 0.0.0.0 apas.aipai.com
+0.0.0.0 mlog.aipai.com
+0.0.0.0 bmp.ali213.net
 0.0.0.0 bmp1.ali213.net
 0.0.0.0 web.ali213.net
 0.0.0.0 a.fengyx.com
 0.0.0.0 g.wan.douyu.com
 0.0.0.0 wan.douyu.com
+0.0.0.0 click.gamersky.com
 0.0.0.0 ja.gamersky.com
 0.0.0.0 att.stargame.com
 0.0.0.0 appsupport.stargame.com
@@ -22232,6 +22284,7 @@
 0.0.0.0 adp.s8bbs.com
 0.0.0.0 adv.s8bbs.com
 0.0.0.0 attach.s8bbs.com
+0.0.0.0 content.s8bbs.com
 0.0.0.0 img.s8bbs.com
 0.0.0.0 s1.s8tu.com
 0.0.0.0 a.xywy.com
@@ -22286,11 +22339,13 @@
 0.0.0.0 tracklog.58.com
 0.0.0.0 zpservice.58.com
 0.0.0.0 click1n.soufun.com
+0.0.0.0 clickm.fang.com
 0.0.0.0 clickn.fang.com
 0.0.0.0 countpvn.light.fang.com
 0.0.0.0 countubn.light.soufun.com
 0.0.0.0 mshow.fang.com
 0.0.0.0 tongji.home.soufun.com
+0.0.0.0 cpro.fangtoo.com
 0.0.0.0 ubm.fangtoo.com
 0.0.0.0 ad.ganji.com
 0.0.0.0 analytics.ganji.com
@@ -22365,6 +22420,7 @@
 0.0.0.0 imgad0.pconline.com.cn
 0.0.0.0 33.pcpop.com
 0.0.0.0 count.pcpop.com
+0.0.0.0 all.rising.com.cn
 0.0.0.0 game.rising.cn
 0.0.0.0 wan.rising.cn
 0.0.0.0 404.safedog.cn
@@ -22387,6 +22443,7 @@
 0.0.0.0 pvm.zol.com.cn
 0.0.0.0 pvmsite.zol.com.cn
 0.0.0.0 pvsite.zol.com.cn
+0.0.0.0 pvtest.zol.com.cn
 0.0.0.0 stat.zol.com.cn
 0.0.0.0 wappv.zol.com.cn
 0.0.0.0 ydjs.zol.com.cn
@@ -22457,6 +22514,7 @@
 0.0.0.0 huishenghuiying.com.cn
 0.0.0.0 www.huishenghuiying.com.cn
 0.0.0.0 coreldrawchina.com
+0.0.0.0 www.coreldrawchina.com
 0.0.0.0 shankejingling.com
 0.0.0.0 www.shankejingling.com
 0.0.0.0 www.mairuan.com
@@ -22516,9 +22574,11 @@
 0.0.0.0 betterzip.net
 0.0.0.0 www.17zhaole.com
 0.0.0.0 hz.miercn.com
+0.0.0.0 tongji.miercn.com
 0.0.0.0 js.firefang.cn
 0.0.0.0 zzjs2.firefang.cn
 0.0.0.0 1.xilu.com
+0.0.0.0 newspage.xilu.com
 0.0.0.0 same.chinadaily.com.cn
 0.0.0.0 usercollection.chinadaily.com.cn
 0.0.0.0 me.afp.chinanews.com
@@ -22591,6 +22651,7 @@
 0.0.0.0 static.jebe.renren.com
 0.0.0.0 xray.jebe.renren.com
 0.0.0.0 cmm.xmfish.com
+0.0.0.0 img.cmm.xmfish.com
 0.0.0.0 sugar.zhihu.com
 0.0.0.0 zhihu-web-analytics.zhihu.com
 0.0.0.0 a.77shw.com
@@ -22615,6 +22676,7 @@
 0.0.0.0 jfm4.pop.baofeng.net
 0.0.0.0 listlog.baofeng.net
 0.0.0.0 nclog.mars.baofeng.net
+0.0.0.0 nclog.pad.baofeng.net
 0.0.0.0 loading.baofeng5.baofeng.net
 0.0.0.0 onlinetips.baofeng5.baofeng.net
 0.0.0.0 clicklog.moviebox.baofeng.net
@@ -22656,6 +22718,7 @@
 0.0.0.0 v2.log.mgtv.com
 0.0.0.0 imgaliyun.da.mgtv.com
 0.0.0.0 m2.da.mgtv.com
+0.0.0.0 mobile.da.mgtv.com
 0.0.0.0 mobile2.da.mgtv.com
 0.0.0.0 pc.da.mgtv.com
 0.0.0.0 pc1.da.mgtv.com
@@ -22665,6 +22728,7 @@
 0.0.0.0 web2.da.mgtv.com
 0.0.0.0 x.da.mgtv.com
 0.0.0.0 y.da.mgtv.com
+0.0.0.0 ys.da.mgtv.com
 0.0.0.0 log.da.hunantv.com
 0.0.0.0 log.event.hunantv.com
 0.0.0.0 log.p2p.hunantv.com
@@ -22698,6 +22762,7 @@
 0.0.0.0 dmapp.youku.com
 0.0.0.0 html.atm.youku.com
 0.0.0.0 ipm.atm.youku.com
+0.0.0.0 myes.youku.com
 0.0.0.0 r.l.youku.com
 0.0.0.0 service.danmu.youku.com
 0.0.0.0 statis.mobile.youku.com
@@ -22724,6 +22789,7 @@
 0.0.0.0 1.1010pic.com
 0.0.0.0 1.bashenghuo.com
 0.0.0.0 1.qksapp.net
+0.0.0.0 1.yitooo.net
 0.0.0.0 1178.shucong.com
 0.0.0.0 1234xm.com
 0.0.0.0 1495039.com
@@ -22746,6 +22812,8 @@
 0.0.0.0 3338632.com
 0.0.0.0 35baba.cn
 0.0.0.0 38c99.com
+0.0.0.0 422903.com
+0.0.0.0 477116.cc
 0.0.0.0 5.qqm98.com
 0.0.0.0 526d.uunice.com
 0.0.0.0 526dimg.uunice.com
@@ -22760,12 +22828,14 @@
 0.0.0.0 6vhao.kkcaicai.com
 0.0.0.0 7.iscrv.com
 0.0.0.0 771058.cc
+0.0.0.0 749808.com
 0.0.0.0 7mnpeh.com1.z0.glb.clouddn.com
 0.0.0.0 822.dlads.cn
 0.0.0.0 846.move7.com
 0.0.0.0 8882915.com
 0.0.0.0 8866786.com
 0.0.0.0 8kd7ha.com
+0.0.0.0 910weixin.com
 0.0.0.0 9566180.com
 0.0.0.0 a.198banjia.com
 0.0.0.0 a.90370.com
@@ -22801,6 +22871,7 @@
 0.0.0.0 ad.1ting.com
 0.0.0.0 ad.eplayer.is
 0.0.0.0 ad.holaq.com
+0.0.0.0 ad.lflucky.com
 0.0.0.0 ad.lqalm.com
 0.0.0.0 ad.pornimg.xyz
 0.0.0.0 ad.tatatimes.com
@@ -22812,6 +22883,7 @@
 0.0.0.0 ads.oneway.mobi
 0.0.0.0 ads.passiontimes.hk
 0.0.0.0 ads.reader.yueyouxs.com
+0.0.0.0 ads.vipbaihe.com
 0.0.0.0 adsc.wasu.tv
 0.0.0.0 adsdk.vivo.com.cn
 0.0.0.0 adservice.google.com.hk
@@ -22819,6 +22891,7 @@
 0.0.0.0 adsmind.ugdtimg.com
 0.0.0.0 adstore-index-1252524079.file.myqcloud.com
 0.0.0.0 adt.cpatrk.net
+0.0.0.0 adx.dlads.cn
 0.0.0.0 ae01.alicdn.com
 0.0.0.0 aes01.com
 0.0.0.0 aexz.rm.fhxiaoshuo.com
@@ -22831,6 +22904,7 @@
 0.0.0.0 ak.hetaruvg.com
 0.0.0.0 akmxts.com
 0.0.0.0 alifixed.cn
+0.0.0.0 alipay.dajiadou6.com
 0.0.0.0 amae.zjcapital.cn
 0.0.0.0 amiok.org
 0.0.0.0 an.wikigifth.com
@@ -22850,6 +22924,7 @@
 0.0.0.0 app.3987.com
 0.0.0.0 app.hytdsm.com
 0.0.0.0 app.jgyee.com
+0.0.0.0 app.juwang.com
 0.0.0.0 app.lz55.cn
 0.0.0.0 app.qksapp.net
 0.0.0.0 app.tanwan.com
@@ -22864,6 +22939,7 @@
 0.0.0.0 askdjfsl.51gongxiao.com
 0.0.0.0 assets.258ydh.com
 0.0.0.0 aswl.zjhim.com
+0.0.0.0 atplay.cn
 0.0.0.0 ausoafab.net
 0.0.0.0 av.u5m4.cn
 0.0.0.0 ayidaye.m.zwdu.com
@@ -22896,6 +22972,7 @@
 0.0.0.0 bd2-china.xsfaya.com
 0.0.0.0 bd3.chuiyue.com
 0.0.0.0 bd4.chuiyue.com
+0.0.0.0 bdcode.qinglm.com
 0.0.0.0 bdjiaoben.wmxa.cn
 0.0.0.0 bdjs.ixiumei.com
 0.0.0.0 bdjs1.ixiumei.com
@@ -22919,12 +22996,14 @@
 0.0.0.0 c.acgshenshicha.cn
 0.0.0.0 c.bayongzx.cn
 0.0.0.0 c.cqdjhj.cn
+0.0.0.0 c.cyhx98.com
 0.0.0.0 c.cyto-biotherapy.com
 0.0.0.0 c.daizhangguanjia.com.cn
 0.0.0.0 c.dcghp.top
 0.0.0.0 c.dcgwnhk.cn
 0.0.0.0 c.dengbaozx.cn
 0.0.0.0 c.f1zd.com
+0.0.0.0 c.jumorecn.com.cn
 0.0.0.0 c.lianwangtech.com
 0.0.0.0 c.lovame.com.cn
 0.0.0.0 c.mkmp365.com
@@ -22979,6 +23058,7 @@
 0.0.0.0 charlotteyeon.com
 0.0.0.0 chemdraw.com
 0.0.0.0 chuantu.biz
+0.0.0.0 chykohija.pro
 0.0.0.0 cjiv.chengjie168.com.cn
 0.0.0.0 clc.wanmancn.com
 0.0.0.0 clenchedyouthmatching.com
@@ -23013,6 +23093,7 @@
 0.0.0.0 cz.ifeng0.com
 0.0.0.0 cz75pw.kl0ru78.xyz
 0.0.0.0 czf.cchfjz.com
+0.0.0.0 d.admx.baixing.com
 0.0.0.0 d.beigedi.com
 0.0.0.0 d.jjyx.com
 0.0.0.0 d.rexuebi.com
@@ -23068,6 +23149,7 @@
 0.0.0.0 dsjsee.dqgpb.com
 0.0.0.0 dsp.atomhike.com
 0.0.0.0 dsp.dianru.com
+0.0.0.0 dspmy.ge95.com
 0.0.0.0 dsxdn.com
 0.0.0.0 dw.koudaibl.com
 0.0.0.0 dy886.cn
@@ -23096,6 +23178,7 @@
 0.0.0.0 e.fengyx.com
 0.0.0.0 e.ffanq.com
 0.0.0.0 e.focuscat.com
+0.0.0.0 e.gcaog.com
 0.0.0.0 e.gk277.cn
 0.0.0.0 e.gomev.cn
 0.0.0.0 e.gsycdb.com
@@ -23138,6 +23221,7 @@
 0.0.0.0 ee.6x53p.cn
 0.0.0.0 ee.71zrh.cn
 0.0.0.0 ee.89kvh.cn
+0.0.0.0 ee.8t5xo.cn
 0.0.0.0 ee.f2z4d.cn
 0.0.0.0 ee.grtnahd.cn
 0.0.0.0 ee.hdboping.com
@@ -23207,6 +23291,7 @@
 0.0.0.0 gfd.huigoushop.com
 0.0.0.0 gg.1whour.com
 0.0.0.0 gg.kkcaicai.com
+0.0.0.0 ggcode.2345.com
 0.0.0.0 gho.ysbjgjwh.com
 0.0.0.0 global.ymtracking.com
 0.0.0.0 gm.uc003.com
@@ -23252,9 +23337,11 @@
 0.0.0.0 hz1.lanmei80.com
 0.0.0.0 hzdaye.m.zwdu.com
 0.0.0.0 hzyd.cdn.bcebos.com
+0.0.0.0 hzyuw.com
 0.0.0.0 i.dhios001ios.fit
 0.0.0.0 i.hao61.net
 0.0.0.0 i.jads.co
+0.0.0.0 i.niupic.com
 0.0.0.0 i2.akjunshi.com
 0.0.0.0 i4.fuimg.com
 0.0.0.0 i5.akjunshi.com
@@ -23290,6 +23377,7 @@
 0.0.0.0 img2.km.com
 0.0.0.0 img3.km.com
 0.0.0.0 img3.qy0.ru
+0.0.0.0 imgs.dlads.cn
 0.0.0.0 in.jghcy.com
 0.0.0.0 in.mengpr.com
 0.0.0.0 inrhyhorntor.com
@@ -23300,6 +23388,7 @@
 0.0.0.0 its.fugetech.com
 0.0.0.0 iyfnz.com
 0.0.0.0 j.baminw.cn
+0.0.0.0 j.biquge520.cc
 0.0.0.0 j.chaorenjiaoshi.com
 0.0.0.0 j.faacliltate.com
 0.0.0.0 j.fd7c.com
@@ -23345,6 +23434,7 @@
 0.0.0.0 js.ptmind.com
 0.0.0.0 js.sanwen.net
 0.0.0.0 js.sghjtc.xyz
+0.0.0.0 js.start1999.com
 0.0.0.0 js.wpadmngr.com
 0.0.0.0 js.xz6d.com
 0.0.0.0 js.yalongrope.cn
@@ -23358,6 +23448,7 @@
 0.0.0.0 js5162.yongkang6.com
 0.0.0.0 js74.yqjxzw.com
 0.0.0.0 js84.enyayinxiang.com
+0.0.0.0 js883.yongkang6.com
 0.0.0.0 js9318.bllzgqbyp.com
 0.0.0.0 jsc.adskeeper.com
 0.0.0.0 jscdn.99pps.com
@@ -23369,9 +23460,11 @@
 0.0.0.0 jy.ggweb.net
 0.0.0.0 jyz.fjtzjy.com
 0.0.0.0 k.85wa.cn
+0.0.0.0 k.bnuni.com
 0.0.0.0 k.jinxiuzhilv.com
 0.0.0.0 k.qzzxjc.com
 0.0.0.0 k.wudejia.com
+0.0.0.0 kdl.huaxinsp.cn
 0.0.0.0 kfewaz.zh1155.com
 0.0.0.0 kil.longkoupeanut.cn
 0.0.0.0 kim.lfhnkp.com
@@ -23385,6 +23478,7 @@
 0.0.0.0 kogutcho.net
 0.0.0.0 kpshx.douguo.com
 0.0.0.0 kti.mcjjsdhfg.cn
+0.0.0.0 kveaa.com
 0.0.0.0 kvecc.com
 0.0.0.0 kvemm.com
 0.0.0.0 kvezz.com
@@ -23448,9 +23542,11 @@
 0.0.0.0 m.ayues.com
 0.0.0.0 m.baiyangzs.com
 0.0.0.0 m.beidian.com
+0.0.0.0 m.bentengcn.com
 0.0.0.0 m.biquge5200.cc
 0.0.0.0 m.bsnnk.com
 0.0.0.0 m.cdntlz.cn
+0.0.0.0 m.cdxtny.cn
 0.0.0.0 m.cenrs.com
 0.0.0.0 m.chexiw.com
 0.0.0.0 m.coenr.com
@@ -23459,6 +23555,7 @@
 0.0.0.0 m.dante2007.com
 0.0.0.0 m.dceni.com
 0.0.0.0 m.du1du.org
+0.0.0.0 m.duias.com
 0.0.0.0 m.dydd.xyz
 0.0.0.0 m.ecenf.com
 0.0.0.0 m.ediun.com
@@ -23516,6 +23613,7 @@
 0.0.0.0 m.m19ud.cn
 0.0.0.0 m.mLabf.cn
 0.0.0.0 m.maiduoer.com
+0.0.0.0 m.mcnnic.com
 0.0.0.0 m.miaoxinqipei.com
 0.0.0.0 m.msujd.cn
 0.0.0.0 m.mxguan.com
@@ -23532,9 +23630,11 @@
 0.0.0.0 m.qcw.com
 0.0.0.0 m.qlaot.com
 0.0.0.0 m.quanxiaoshuo.org
+0.0.0.0 m.quanxs.net
 0.0.0.0 m.s47e8.cn
 0.0.0.0 m.sanjiangge.com
 0.0.0.0 m.sdaih.com
+0.0.0.0 m.sfscooter.cn
 0.0.0.0 m.sobiquge.com
 0.0.0.0 m.symad.cn
 0.0.0.0 m.symaj.cn
@@ -23605,6 +23705,7 @@
 0.0.0.0 miui.hftaili.com
 0.0.0.0 miv.ububyiw6655.xyz
 0.0.0.0 mj70.cn
+0.0.0.0 mjf.lijun8.com
 0.0.0.0 mldy.rsgbt.cn
 0.0.0.0 mldy.wttpgq.cn
 0.0.0.0 mldy.yxxgab.cn
@@ -23625,6 +23726,7 @@
 0.0.0.0 ms.actingidekex.cn
 0.0.0.0 ms.cnczjy.com
 0.0.0.0 ms.continuedsys.cn
+0.0.0.0 ms.ienkdaccessible.cn
 0.0.0.0 mscs.svaeuzh.cn
 0.0.0.0 msg.eclicks.cn
 0.0.0.0 mt.4go.cc
@@ -23699,6 +23801,7 @@
 0.0.0.0 pc.weizhenwx.com
 0.0.0.0 photo.boweineng.cn
 0.0.0.0 photo.ccjxybj.cn
+0.0.0.0 photo.dhford.cn
 0.0.0.0 photo.domainrank.cn
 0.0.0.0 photo.epowuxiao.cn
 0.0.0.0 photo.headwell.cn
@@ -23826,6 +23929,7 @@
 0.0.0.0 sjbtn.appfh.com
 0.0.0.0 sjj.jsyjwj.com
 0.0.0.0 smartad.10010.com
+0.0.0.0 smucdn.com
 0.0.0.0 so.tsscnw.cn
 0.0.0.0 sod.onelink.me
 0.0.0.0 sp.chemacid.cn
@@ -23855,6 +23959,7 @@
 0.0.0.0 storage.29293.com
 0.0.0.0 storage.baomihua.com
 0.0.0.0 streamsb.net
+0.0.0.0 su.8881919.cc
 0.0.0.0 suoooi.cn
 0.0.0.0 sv.vgimer.cn
 0.0.0.0 swappdl.duoyi.com
@@ -23888,6 +23993,7 @@
 0.0.0.0 tb.code.twyxi.com
 0.0.0.0 td.xue63.com
 0.0.0.0 te.xclvq.cn
+0.0.0.0 tech.hellobya.cn
 0.0.0.0 tech.qgdvyvd.cn
 0.0.0.0 tect.hellobya.cn
 0.0.0.0 tejia.gaibang.fun
@@ -23909,6 +24015,7 @@
 0.0.0.0 tj.tongjiwo.com
 0.0.0.0 tj.tt1386.com
 0.0.0.0 tjpv.twh5.com
+0.0.0.0 tmp.hnshanju.com
 0.0.0.0 toateeli.net
 0.0.0.0 toblog.ctobsnssdk.com
 0.0.0.0 tongji.bohe.cn
@@ -23969,6 +24076,7 @@
 0.0.0.0 v.heygugu.com
 0.0.0.0 v.jumorecn.com.cn
 0.0.0.0 v.lovame.com.cn
+0.0.0.0 v.oq68.com
 0.0.0.0 v.originz.cn
 0.0.0.0 v.oumaite168.com.cn
 0.0.0.0 v.pengmingx.cn
@@ -23976,12 +24084,14 @@
 0.0.0.0 v.szpaopao.com
 0.0.0.0 v.xbjcgs.cn
 0.0.0.0 v.zoepb.cn
+0.0.0.0 v4g.cn
 0.0.0.0 vc.vgimer.cn
 0.0.0.0 vebadu.com
 0.0.0.0 vgf.zuihuixuan.com
 0.0.0.0 vhd23.cnsanheng.cn
 0.0.0.0 vhec.jhjhyn.cn
 0.0.0.0 vip.hyz86.com
+0.0.0.0 vip.lanmeifeel.xyz
 0.0.0.0 vip.pai76.com
 0.0.0.0 vip.qqxwf.com
 0.0.0.0 vip.zhuba8.com
@@ -24004,9 +24114,11 @@
 0.0.0.0 vs8.gzcu.u3.ucweb.com
 0.0.0.0 vstlog.17u.cn
 0.0.0.0 vvw.wxbgf.top
+0.0.0.0 vvw.xiangwangdesh.com
 0.0.0.0 w.cube3d.cn
 0.0.0.0 w.irs03.com
 0.0.0.0 w.waacorp.com
+0.0.0.0 w.xiaopiaoyou.com
 0.0.0.0 w.yinyuehu.cn
 0.0.0.0 w1.jinyueya.net
 0.0.0.0 w3.yinyuehu.cn
@@ -24039,6 +24151,7 @@
 0.0.0.0 ww.xiaopiaoyou.com
 0.0.0.0 www-777563.com
 0.0.0.0 www.0086555.com
+0.0.0.0 www.100fenlm.com
 0.0.0.0 www.163ren.com
 0.0.0.0 www.18dusun.com
 0.0.0.0 www.22222jsc.com
@@ -24093,10 +24206,12 @@
 0.0.0.0 www.cooolyi.com
 0.0.0.0 www.dadjia.com
 0.0.0.0 www.dajean.com
+0.0.0.0 www.danpinwu.com
 0.0.0.0 www.danweijungu5812.top
 0.0.0.0 www.dgfggy.com
 0.0.0.0 www.dianomi.com
 0.0.0.0 www.diediao.com
+0.0.0.0 www.doulaikanapp.com
 0.0.0.0 www.dqsft.com
 0.0.0.0 www.dulaiduapp.com
 0.0.0.0 www.duobaoqj.com
@@ -24125,12 +24240,15 @@
 0.0.0.0 www.hndiyikj.com
 0.0.0.0 www.huishenghuiying.com
 0.0.0.0 www.hunpingou.com
+0.0.0.0 www.hyfyuan.com
 0.0.0.0 www.hzxfmc.com
 0.0.0.0 www.iasuv928u1q.top
 0.0.0.0 www.ihuanmei.com
 0.0.0.0 www.ilkwork.com
+0.0.0.0 www.insuf.cn
 0.0.0.0 www.isitone.com
 0.0.0.0 www.jacklm3.com
+0.0.0.0 www.jagcn.com
 0.0.0.0 www.jav23.com
 0.0.0.0 www.javascriptobfuscator.com
 0.0.0.0 www.jiq336.com
@@ -24170,6 +24288,7 @@
 0.0.0.0 www.nlzq888.com
 0.0.0.0 www.nmpcdn.com
 0.0.0.0 www.nvshenfan.com
+0.0.0.0 www.oiaqbedrvfh1834.top
 0.0.0.0 www.oollttqq.com
 0.0.0.0 www.ooniu.com
 0.0.0.0 www.pintour.com
@@ -24189,6 +24308,7 @@
 0.0.0.0 www.shglegle.com
 0.0.0.0 www.shouyoutan.com
 0.0.0.0 www.slkeq.com
+0.0.0.0 www.smucdn.com
 0.0.0.0 www.somennew.com
 0.0.0.0 www.song001.com
 0.0.0.0 www.souid.com
@@ -24204,6 +24324,7 @@
 0.0.0.0 www.ttyyuuoo.com
 0.0.0.0 www.tui1999.com
 0.0.0.0 www.tujidao.com
+0.0.0.0 www.u8xs.com
 0.0.0.0 www.ucsmqq.site
 0.0.0.0 www.vangmobi.com
 0.0.0.0 www.vbnm888.com
@@ -24222,6 +24343,7 @@
 0.0.0.0 www.xiaohui2.cn
 0.0.0.0 www.xtcdbb.cn
 0.0.0.0 www.xtwjx.cn
+0.0.0.0 www.xxeden.com
 0.0.0.0 www.xxkhh.com
 0.0.0.0 www.xxxfeng.com
 0.0.0.0 www.ybtianxi.com
@@ -24256,6 +24378,7 @@
 0.0.0.0 xiaoshuo.kp53.cn
 0.0.0.0 xiazai.cdren.com
 0.0.0.0 xinghao89.com
+0.0.0.0 xj.zjhim.com
 0.0.0.0 xji.qwxcs.com
 0.0.0.0 xkdi.jiaxinkang.cn
 0.0.0.0 xlylqx.com
@@ -24288,6 +24411,7 @@
 0.0.0.0 yijuxie.com
 0.0.0.0 yiqitiao.chushoushijian.cn
 0.0.0.0 ymjs.adutp.com
+0.0.0.0 ynwqls.com
 0.0.0.0 youyijia021.com
 0.0.0.0 yt-adp.ws.126.net
 0.0.0.0 yts.ytsyyey.com
@@ -24300,6 +24424,7 @@
 0.0.0.0 yxyhtea.com
 0.0.0.0 z1.cnywst.com
 0.0.0.0 z1.yunl1.com
+0.0.0.0 z1.zhishidu.com
 0.0.0.0 z2.cnywst.com
 0.0.0.0 z2.yunl1.com
 0.0.0.0 z2.zhishidu.com
@@ -24317,6 +24442,8 @@
 0.0.0.0 zxcs.ggwan.com
 0.0.0.0 zxcs.linghit.com
 0.0.0.0 zxgghn.25ku.com
+0.0.0.0 zxr.fzxrjx.com
+0.0.0.0 zzcw.office-mall.net
 0.0.0.0 zzsdtzb.com
 0.0.0.0 zzy.mipujia.com
 0.0.0.0 zzy.weibopie.com
@@ -24372,6 +24499,7 @@
 0.0.0.0 adimg.uimserv.net
 0.0.0.0 adcdn.goo.ne.jp
 0.0.0.0 adimp.excite.co.jp
+0.0.0.0 ai.yimg.jp
 0.0.0.0 ard.yahoo.co.jp
 0.0.0.0 rd.ane.yahoo.co.jp
 0.0.0.0 adimg1.chosun.com
@@ -24391,10 +24519,13 @@
 0.0.0.0 ad4.bigmir.net
 0.0.0.0 ad5.bigmir.net
 0.0.0.0 ad6.bigmir.net
+0.0.0.0 ad7.bigmir.net
 0.0.0.0 adi.bigmir.net
 0.0.0.0 c.bigmir.net
+0.0.0.0 i.bigmir.net
 0.0.0.0 stat.bigmir.net
 0.0.0.0 h.holder.com.ua
+0.0.0.0 ads.cyberctm.com
 0.0.0.0 ads.doublemax.net
 0.0.0.0 eland.doublemax.net
 0.0.0.0 static.doublemax.net
@@ -24409,6 +24540,7 @@
 0.0.0.0 imagead-gtut.cdn.hinet.net
 0.0.0.0 mail-ad2.hisys.hinet.net
 0.0.0.0 weblivead-hamivideo.cdn.hinet.net
+0.0.0.0 dsp-onead.cdn.hinet.net
 0.0.0.0 ad-ettoday.cdn.hinet.net
 0.0.0.0 mail-ad3.hisys.hinet.net
 0.0.0.0 ndm-onead.cdn.hinet.net
@@ -24428,6 +24560,7 @@
 0.0.0.0 aos-creative.prf.hn
 0.0.0.0 ad.pchome.com.tw
 0.0.0.0 ad.pixnet.net
+0.0.0.0 ad1.udn.com
 0.0.0.0 ad2.udn.com
 0.0.0.0 ad3.udn.com
 0.0.0.0 ad4.udn.com
@@ -24447,6 +24580,7 @@
 0.0.0.0 ad.obuy.tw
 0.0.0.0 ads.fetnet.net
 0.0.0.0 ads.ttv.com.tw
+0.0.0.0 drd.hauchi.com.tw
 0.0.0.0 ysm.hauchi.com.tw
 0.0.0.0 r.pixgold.com
 0.0.0.0 ad.unimhk.com
@@ -24455,7 +24589,9 @@
 0.0.0.0 static.snapmobile.asia
 0.0.0.0 adx.adxglobal.com
 0.0.0.0 lndnserror6.wo.com.cn
+0.0.0.0 lndnserror7.wo.com.cn
 0.0.0.0 hbdnserror7.wo.com.cn
+0.0.0.0 hivedata.cc
 0.0.0.0 offline-adv.oray.com
 0.0.0.0 hao.qquu8.com
 0.0.0.0 hao549.com
@@ -24469,6 +24605,7 @@
 0.0.0.0 l.minisplat.cn
 0.0.0.0 o.minisplat.cn
 0.0.0.0 u0.s.minisplat.cn
+0.0.0.0 u1.s.minisplat.cn
 0.0.0.0 u2.s.minisplat.cn
 0.0.0.0 144.dragonparking.com
 0.0.0.0 930.dragonparking.com
@@ -24498,6 +24635,8 @@
 0.0.0.0 dl.sybspools.com
 0.0.0.0 kr.sybspools.com
 0.0.0.0 1.yhzm.cc
+0.0.0.0 www.hao934.com
+0.0.0.0 www.716703.com
 0.0.0.0 img.toppr.com.cn
 0.0.0.0 sspapi.youxiaoad.com
 0.0.0.0 c.35kds.com
@@ -24536,6 +24675,7 @@
 0.0.0.0 www.cqsta.com
 0.0.0.0 www.jiubuhua.com
 0.0.0.0 dd.wx16999.com
+0.0.0.0 weixin.renrenying.com
 0.0.0.0 jump.ishop789.com
 0.0.0.0 xmrminer.cc
 0.0.0.0 www.coinhive.com
@@ -24572,6 +24712,7 @@
 0.0.0.0 i.clkservice.youdao.com
 0.0.0.0 m.clkservice.youdao.com
 0.0.0.0 p.clkservice.youdao.com
+0.0.0.0 s.clkservice.youdao.com
 0.0.0.0 clkservice.youdao.com
 0.0.0.0 clkservice.mail.youdao.com
 0.0.0.0 clkservice.union.youdao.com
@@ -24614,15 +24755,18 @@
 0.0.0.0 unionimage.baidu.com
 0.0.0.0 pups.bdimg.com
 0.0.0.0 rigel.baidustatic.com
+0.0.0.0 api0.tuisong.baidu.com
 0.0.0.0 api1.tuisong.baidu.com
 0.0.0.0 api2.tuisong.baidu.com
 0.0.0.0 api3.tuisong.baidu.com
 0.0.0.0 api4.tuisong.baidu.com
 0.0.0.0 api5.tuisong.baidu.com
+0.0.0.0 api6.tuisong.baidu.com
 0.0.0.0 api7.tuisong.baidu.com
 0.0.0.0 api8.tuisong.baidu.com
 0.0.0.0 api9.tuisong.baidu.com
 0.0.0.0 sa.tuisong.baidu.com
+0.0.0.0 sa0.tuisong.baidu.com
 0.0.0.0 sa1.tuisong.baidu.com
 0.0.0.0 sa3.tuisong.baidu.com
 0.0.0.0 hdj.baidu.com
@@ -24642,7 +24786,9 @@
 0.0.0.0 jump.001union.com
 0.0.0.0 jump.baidu.001union.com
 0.0.0.0 count.1133.cc
+0.0.0.0 images1.1133.cc
 0.0.0.0 img7.1133.cc
+0.0.0.0 img9.1133.cc
 0.0.0.0 bdcode.2345.com
 0.0.0.0 bdsearch.2345.com
 0.0.0.0 jifen.2345.com
@@ -24662,6 +24808,7 @@
 0.0.0.0 tao.37wan.com
 0.0.0.0 wz.37wan.com
 0.0.0.0 c02.3dwwwgame.com
+0.0.0.0 d3d.3dwwwgame.com
 0.0.0.0 r01.3dwwwgame.com
 0.0.0.0 3gmimo.com
 0.0.0.0 stage.3gmimo.com
@@ -24700,11 +24847,13 @@
 0.0.0.0 app.oadz.com
 0.0.0.0 dev.oadz.com
 0.0.0.0 dm.oadz.com
+0.0.0.0 dsp.oadz.com
 0.0.0.0 fac2.oadz.com
 0.0.0.0 push.oadz.com
 0.0.0.0 s.oadz.com
 0.0.0.0 a.api.ad-locus.com
 0.0.0.0 ad-locus.com
+0.0.0.0 api.ad-locus.com
 0.0.0.0 user.ad-locus.com
 0.0.0.0 log.ad-locus.com
 0.0.0.0 g.log.ad-locus.com
@@ -24724,11 +24873,13 @@
 0.0.0.0 stat.adbana.com
 0.0.0.0 aduu.cn
 0.0.0.0 mgr.aduu.cn
+0.0.0.0 res.aduu.cn
 0.0.0.0 appuu.cn
 0.0.0.0 www.appuu.cn
 0.0.0.0 cm.reachmax.cn
 0.0.0.0 m.reachmax.cn
 0.0.0.0 v2.reachmax.cn
+0.0.0.0 c-hzgt2.getui.com
 0.0.0.0 api.gi.igexin.com
 0.0.0.0 sdk.conf.igexin.com
 0.0.0.0 sdk.open.amp.igexin.com
@@ -24745,13 +24896,16 @@
 0.0.0.0 8chzga.v.admaster.com.cn
 0.0.0.0 8dcyqu.c.admaster.com.cn
 0.0.0.0 c.admaster.com.cn
+0.0.0.0 click.admaster.com.cn
 0.0.0.0 letv.axp.admaster.com.cn
 0.0.0.0 pptv.adx.admaster.com.cn
+0.0.0.0 rtb.admaster.com.cn
 0.0.0.0 smt.admaster.com.cn
 0.0.0.0 v.admaster.com.cn
 0.0.0.0 vbaof.admaster.com.cn
 0.0.0.0 vhunantv.admaster.com.cn
 0.0.0.0 view.admaster.com.cn
+0.0.0.0 viqiyi.admaster.com.cn
 0.0.0.0 vletv.admaster.com.cn
 0.0.0.0 vqq.admaster.com.cn
 0.0.0.0 vsohu.admaster.com.cn
@@ -24787,6 +24941,7 @@
 0.0.0.0 dspimg.adsame.com
 0.0.0.0 eagleasp.adsame.com
 0.0.0.0 easynews.adsame.com
+0.0.0.0 hnb2c.adsame.com
 0.0.0.0 i.adsame.com
 0.0.0.0 ifeng.adsame.com
 0.0.0.0 jfdaily.adsame.com
@@ -24815,6 +24970,7 @@
 0.0.0.0 xinhuanet.adsame.com
 0.0.0.0 yaolan.adsame.com
 0.0.0.0 www.adsame.com
+0.0.0.0 juxiao.adsmogo.net
 0.0.0.0 www.adsmogo.net
 0.0.0.0 adsmogo.com
 0.0.0.0 click1forhz.adsmogo.com
@@ -24869,6 +25025,7 @@
 0.0.0.0 tt4.agrantsem.com
 0.0.0.0 ceadx.agrantsem.com
 0.0.0.0 tt.agrantsem.com
+0.0.0.0 api.agrantsem.com
 0.0.0.0 se.api.agrantsem.com
 0.0.0.0 360dianjing.agrantsem.com
 0.0.0.0 kd.api.agrantsem.com
@@ -24876,6 +25033,7 @@
 0.0.0.0 allyes.com
 0.0.0.0 ait025.analysys.cn
 0.0.0.0 ait240.analysys.cn
+0.0.0.0 api2.analysys.cn
 0.0.0.0 api721.analysys.cn
 0.0.0.0 urd103.analysys.cn
 0.0.0.0 urd345.analysys.cn
@@ -24912,9 +25070,12 @@
 0.0.0.0 author.bloggerads.net
 0.0.0.0 ad.bloggerads.net
 0.0.0.0 ad2.bloggerads.net
+0.0.0.0 css.bloggerads.net
 0.0.0.0 lt.bloggerads.net
 0.0.0.0 pic.bloggerads.net
+0.0.0.0 pic2.bloggerads.net
 0.0.0.0 piccdn.bloggerads.net
+0.0.0.0 img.scupio.com
 0.0.0.0 ab.hysdknb.com
 0.0.0.0 file.bmob.cn
 0.0.0.0 static.bmob.cn
@@ -25008,8 +25169,10 @@
 0.0.0.0 impression.gridsumdissector.com
 0.0.0.0 recv-vd.gridsumdissector.com
 0.0.0.0 recv-wd.gridsumdissector.com
+0.0.0.0 sso-cas.gridsumdissector.com
 0.0.0.0 static.gridsumdissector.com
 0.0.0.0 api.growingio.com
+0.0.0.0 assets.growingio.com
 0.0.0.0 apihk.growingio.com
 0.0.0.0 crashapi.growingio.com
 0.0.0.0 t.growingio.com
@@ -25043,6 +25206,7 @@
 0.0.0.0 media.jointreport-switch.com
 0.0.0.0 popup.jointreport-switch.com
 0.0.0.0 safe-aisle.jointreport-switch.com
+0.0.0.0 static.jointreport-switch.com
 0.0.0.0 www.jpush.cn
 0.0.0.0 cms.v5.juzi.cn
 0.0.0.0 id.juzi.cn
@@ -25059,6 +25223,7 @@
 0.0.0.0 dmp.kejet.net
 0.0.0.0 ec.kejet.net
 0.0.0.0 hzdmacore.kejet.net
+0.0.0.0 m.kejet.net
 0.0.0.0 rtb-p.kejet.net
 0.0.0.0 as.kejet.com
 0.0.0.0 code.kejet.com
@@ -25083,6 +25248,7 @@
 0.0.0.0 adv.madserving.com
 0.0.0.0 clk.madserving.com
 0.0.0.0 clk.pdb.madserving.com
+0.0.0.0 imp.madserving.com
 0.0.0.0 imp.pdb.madserving.com
 0.0.0.0 api.dsp.madserving.com
 0.0.0.0 aws.dsp.madserving.com
@@ -25094,6 +25260,7 @@
 0.0.0.0 ad.dongdong.madserving.com
 0.0.0.0 ad.poco.madserving.com
 0.0.0.0 track.madserving.com
+0.0.0.0 cntrack.madserving.com
 0.0.0.0 clkpremium.madserving.com
 0.0.0.0 m.mgogo.com
 0.0.0.0 m1.mgogo.com
@@ -25155,6 +25322,7 @@
 0.0.0.0 a23.ninebox.cn
 0.0.0.0 c.ninebox.cn
 0.0.0.0 push.ninebox.cn
+0.0.0.0 screenshot.ninebox.cn
 0.0.0.0 p.ninebox.cn
 0.0.0.0 img.ninebox.cn
 0.0.0.0 e.ninebox.cn
@@ -25185,10 +25353,12 @@
 0.0.0.0 track.sitetag.us
 0.0.0.0 img.ma.social-touch.com
 0.0.0.0 analytics.talkingdata.net
+0.0.0.0 gaandroid.talkingdata.net
 0.0.0.0 jic.talkingdata.com
 0.0.0.0 tdcv3.talkingdata.net
 0.0.0.0 u.talkingdata.net
 0.0.0.0 www.talkingdata.com
+0.0.0.0 a.appcpa.net
 0.0.0.0 client.tenddata.com
 0.0.0.0 lnk0.com
 0.0.0.0 baidu.dsp.tansuotv.com
@@ -25207,9 +25377,11 @@
 0.0.0.0 s.trafficjam.cn
 0.0.0.0 tag.cdnmaster.cn
 0.0.0.0 sdk.cdnmaster.com
+0.0.0.0 site.cdnmaster.com
 0.0.0.0 api.ujian.cc
 0.0.0.0 l.ujian.cc
 0.0.0.0 t.ujian.cc
+0.0.0.0 v1.ujian.cc
 0.0.0.0 www.ujian.cc
 0.0.0.0 sy-cdnres.unionsy.com
 0.0.0.0 www.unionsy.com
@@ -25223,6 +25395,7 @@
 0.0.0.0 fw.vpon.com
 0.0.0.0 jira.vpon.com
 0.0.0.0 m.vpon.com
+0.0.0.0 tw.adon.vpon.com
 0.0.0.0 tw.api.vpon.com
 0.0.0.0 tw.pub.vpon.com
 0.0.0.0 www.vpon.com
@@ -25269,6 +25442,8 @@
 0.0.0.0 monitor.yigao.com
 0.0.0.0 p.yigao.com
 0.0.0.0 yijifen.com
+0.0.0.0 www.yinooo.com
+0.0.0.0 ylunion.com
 0.0.0.0 www.ylunion.com
 0.0.0.0 w.ymapp.com
 0.0.0.0 img-cdn-spot.ymcdn.cn
@@ -25290,6 +25465,7 @@
 0.0.0.0 pop.youmi.net
 0.0.0.0 wall.static.youmi.net
 0.0.0.0 api.youxiaoad.com
+0.0.0.0 source.youxiaoad.com
 0.0.0.0 ssp.youxiaoad.com
 0.0.0.0 d.yoyi.tv
 0.0.0.0 g.d.yoyi.tv
@@ -25310,6 +25486,7 @@
 0.0.0.0 www.yoyi.com.cn
 0.0.0.0 ad.zhidian3g.cn
 0.0.0.0 soft.zhidian3g.cn
+0.0.0.0 zhidian3g.cn
 0.0.0.0 www.zhidian3g.cn
 0.0.0.0 cm.zhiziyun.com
 0.0.0.0 sspservice.ad-survey.com
@@ -25349,6 +25526,7 @@
 0.0.0.0 www.adcolony.com
 0.0.0.0 ads.adinall.com
 0.0.0.0 app-tj.adinall.com
+0.0.0.0 cdn.adinall.com
 0.0.0.0 pmp.adinall.com
 0.0.0.0 adbma.adk2.co
 0.0.0.0 adplexmedia.adk2.co
@@ -25362,6 +25540,7 @@
 0.0.0.0 m.admedia.com
 0.0.0.0 admeld.adnxs.com
 0.0.0.0 fim.adnxs.com
+0.0.0.0 secure-sin.adnxs.com
 0.0.0.0 sin1.g.adnxs.com
 0.0.0.0 adperium.com
 0.0.0.0 click.adperium.com
@@ -25369,6 +25548,7 @@
 0.0.0.0 s.adroll.com
 0.0.0.0 se.adroll.com
 0.0.0.0 status.adroll.com
+0.0.0.0 growth-tracking.adroll.com
 0.0.0.0 mob.adroll.com
 0.0.0.0 logs.adroll.com
 0.0.0.0 cdn.adsfactor.net
@@ -25405,8 +25585,10 @@
 0.0.0.0 iframes.awempire.com
 0.0.0.0 static.awempire.com
 0.0.0.0 www.beintoo.com
+0.0.0.0 ssum.casalemedia.com
 0.0.0.0 castplatform.com
 0.0.0.0 t.channeladvisor.com
+0.0.0.0 tracking2.channeladvisor.com
 0.0.0.0 vz-cdn.contentabc.com
 0.0.0.0 cdn.fastclick.net
 0.0.0.0 code.fastclick.net
@@ -25457,6 +25639,7 @@
 0.0.0.0 ad-apac.doubleclick.net
 0.0.0.0 adclick.g.doublecklick.net
 0.0.0.0 bid.g.doubleclick.net
+0.0.0.0 afs.googlesyndication.com
 0.0.0.0 video-ad-stats.googlesyndication.com
 0.0.0.0 s0.2mdn.net
 0.0.0.0 media.admob.com
@@ -25464,11 +25647,14 @@
 0.0.0.0 data2.gosquared.com
 0.0.0.0 cm.gtags.net
 0.0.0.0 cms.gtags.net
+0.0.0.0 dat.gtags.net
 0.0.0.0 uma.gtags.net
 0.0.0.0 ut.gtags.net
 0.0.0.0 7208853.hitslink.com
 0.0.0.0 www.hitslink.com
+0.0.0.0 ad.hot-mob.com
 0.0.0.0 m.hot-mob.com
+0.0.0.0 www.hot-mob.com
 0.0.0.0 cdn.hot-mob.com
 0.0.0.0 track.hot-mob.com
 0.0.0.0 wap.hot-mob.com
@@ -25480,11 +25666,13 @@
 0.0.0.0 testad.hot-mob.com
 0.0.0.0 www2.hot-mob.com
 0.0.0.0 webapi.hot-mob.com
+0.0.0.0 cors.hot-mob.com
 0.0.0.0 adsite.hot-mob.com
 0.0.0.0 cdn.hyperpromote.com
 0.0.0.0 cdnas.hyperpromote.com
 0.0.0.0 cdnis.hyperpromote.com
 0.0.0.0 cdnpa.hyperpromote.com
+0.0.0.0 sc.iasds01.com
 0.0.0.0 secure-asia.imrworldwide.com
 0.0.0.0 secure-au.imrworldwide.com
 0.0.0.0 secure-chn.imrworldwide.com
@@ -25518,6 +25706,7 @@
 0.0.0.0 atlas.leadboltads.net
 0.0.0.0 nad.leadboltads.net
 0.0.0.0 training.leadboltads.net
+0.0.0.0 ww1.leadboltads.net
 0.0.0.0 ww4.leadboltads.net
 0.0.0.0 ww3.leadboltads.net
 0.0.0.0 ad7.leadboltads.net
@@ -25529,6 +25718,7 @@
 0.0.0.0 www.mobfox.com
 0.0.0.0 apps.mobilityware.com
 0.0.0.0 ads.mobilityware.com
+0.0.0.0 analytics.mopub.com
 0.0.0.0 www.mopub.com
 0.0.0.0 ads.mydas.mobi
 0.0.0.0 androidsdk.ads.mp.mydas.mobi
@@ -25543,8 +25733,10 @@
 0.0.0.0 ab-config.propellerads.com
 0.0.0.0 report.propellerads.com
 0.0.0.0 tracking.propellerads.com
+0.0.0.0 apiad.propellerads.com
 0.0.0.0 apistats-static.propellerads.com
 0.0.0.0 adp.propellerads.com
+0.0.0.0 native.propellerads.com
 0.0.0.0 pixel.quantserve.com
 0.0.0.0 cdn1.srv.revdepo.com
 0.0.0.0 srv.revdepo.com
@@ -25568,6 +25760,7 @@
 0.0.0.0 seg.sharethis.com
 0.0.0.0 w.sharethis.com
 0.0.0.0 wd-edge.sharethis.com
+0.0.0.0 lp.startapp.com
 0.0.0.0 images.startappservice.com
 0.0.0.0 info.static.startappservice.com
 0.0.0.0 req.startappservice.com
@@ -25587,6 +25780,7 @@
 0.0.0.0 d.turn.com
 0.0.0.0 beacon2.turn.com
 0.0.0.0 static.turn.com
+0.0.0.0 api.turn.com
 0.0.0.0 metrics.turn.com
 0.0.0.0 status.turn.com
 0.0.0.0 ak.ad.turn.com
@@ -25635,6 +25829,7 @@
 0.0.0.0 fans.bestvogue.com
 0.0.0.0 code.hot-mob.com
 0.0.0.0 rad.reporo.net
+0.0.0.0 ads.traffichunt.com
 0.0.0.0 nexus.ensighten.com
 0.0.0.0 cdn.krxd.net
 0.0.0.0 rum-collector.pingdom.net
@@ -25656,6 +25851,7 @@
 0.0.0.0 cdn.atwola.com
 0.0.0.0 ad-stir.com
 0.0.0.0 ad.ad-stir.com
+0.0.0.0 api.ad-stir.com
 0.0.0.0 dist.bpc.ad-stir.com
 0.0.0.0 js.ad-stir.com
 0.0.0.0 rtb.ad-stir.com
@@ -25681,6 +25877,7 @@
 0.0.0.0 ad.adfurikun.jp
 0.0.0.0 api.adfurikun.jp
 0.0.0.0 i.adfurikun.jp
+0.0.0.0 ipua.adfurikun.jp
 0.0.0.0 i-mobile.co.jp
 0.0.0.0 spad.i-mobile.co.jp
 0.0.0.0 spcdnpc.i-mobile.co.jp
@@ -25690,6 +25887,7 @@
 0.0.0.0 spdmg.i-mobile.co.jp
 0.0.0.0 spnet2-1.i-mobile.co.jp
 0.0.0.0 spnet33.i-mobile.co.jp
+0.0.0.0 ssp-bidder.i-mobile.co.jp
 0.0.0.0 analytics.mobadme.jp
 0.0.0.0 car.mobadme.jp
 0.0.0.0 mobadme.jp
@@ -25700,6 +25898,7 @@
 0.0.0.0 output.nend.net
 0.0.0.0 impression.nend.net
 0.0.0.0 ymurase.ad.dev.nend.net
+0.0.0.0 m-hayakawa.ad.dev.nend.net
 0.0.0.0 yamada2-dev.nend.net
 0.0.0.0 ad3.nend.net
 0.0.0.0 rtb.tamura.ad.dev.nend.net
@@ -25707,6 +25906,7 @@
 0.0.0.0 yamada.ad.dev.nend.net
 0.0.0.0 api.nend.net
 0.0.0.0 ad4.nend.net
+0.0.0.0 static-interactive-api.nend.net
 0.0.0.0 st.yengo.com
 0.0.0.0 www.yengo.com
 0.0.0.0 content.adriver.ru
@@ -25722,10 +25922,12 @@
 0.0.0.0 jsc.marketgid.com
 0.0.0.0 gmtdmp.mookie1.com
 0.0.0.0 ru-gmtdmp.mookie1.com
+0.0.0.0 cdn-rtb.sape.ru
 0.0.0.0 dispenser-rtb.sape.ru
 0.0.0.0 ssp-rtb.sape.ru
 0.0.0.0 mg.yadro.ru
 0.0.0.0 st.yandexadexchange.net
+0.0.0.0 rtb.com.ru
 0.0.0.0 sync.1dmp.io
 0.0.0.0 x01.aidata.io
 0.0.0.0 api.rees46.com
@@ -25775,9 +25977,13 @@
 0.0.0.0 baidut.github.io
 0.0.0.0 c16cp358.com
 0.0.0.0 c2.58toto.net
+0.0.0.0 cdn.app.liuxingyul.cn
+0.0.0.0 cdn.img.liuxingyul.cn
 0.0.0.0 down.xiazaidc.com
 0.0.0.0 downlaod.xiaocen.com
+0.0.0.0 download.123cw.cn
 0.0.0.0 download.fuyuncc.com
+0.0.0.0 download.mediaget.com
 0.0.0.0 download.qianka.com
 0.0.0.0 download3.123cw.cn
 0.0.0.0 ffb.feihuo.com
@@ -25786,6 +25992,7 @@
 0.0.0.0 hao.tiandi.com
 0.0.0.0 hao916.com
 0.0.0.0 hjc1990.com
+0.0.0.0 hwt.player888.cn
 0.0.0.0 img.apnanalytics.com
 0.0.0.0 inapp.1sapp.com
 0.0.0.0 iosipa.b0.upaiyun.com
@@ -25806,9 +26013,11 @@
 0.0.0.0 static.hotjar.com
 0.0.0.0 suedai.com
 0.0.0.0 tactics.bainv.net
+0.0.0.0 u.raidmedia.com.cn
 0.0.0.0 update.bainv.net
 0.0.0.0 url.tudown.com
 0.0.0.0 vn543.com
+0.0.0.0 w2528.com
 0.0.0.0 www.142904.com
 0.0.0.0 www.1933000.com
 0.0.0.0 www.203710.com
@@ -25831,10 +26040,12 @@
 0.0.0.0 www.d77777777.com
 0.0.0.0 www.fanqianbb.com
 0.0.0.0 www.iiewl.com
+0.0.0.0 www.jinshagt222.com
 0.0.0.0 www.pj5189.com
 0.0.0.0 www.pp9899.com
 0.0.0.0 www.um0592.com
 0.0.0.0 www.v00087.com
+0.0.0.0 www.xpjylc9977.com
 0.0.0.0 www.ylwy168.com
 0.0.0.0 wwww.649649.com
 0.0.0.0 xpj1.net
@@ -25893,6 +26104,7 @@
 0.0.0.0 tracker.sns.iqiyi.com
 0.0.0.0 paopao0.qiyipic.com
 0.0.0.0 paopao1.qiyipic.com
+0.0.0.0 paopao2.qiyipic.com
 0.0.0.0 paopao3.qiyipic.com
 0.0.0.0 count.game.pps.tv
 0.0.0.0 game.pps.tv
@@ -25918,6 +26130,7 @@
 0.0.0.0 pb.hd.sohu.com.cn
 0.0.0.0 pm.aty.sohu.com
 0.0.0.0 pv.hd.sohu.com
+0.0.0.0 v.aty.sohu.com
 0.0.0.0 vm.aty.sohu.com
 0.0.0.0 vstat.my.tv.sohu.com
 0.0.0.0 vstat.v.blog.sohu.com
@@ -25957,6 +26170,7 @@
 0.0.0.0 rd.kuaigames.com
 0.0.0.0 w.fancyapi.com
 0.0.0.0 l.fancyapi.com
+0.0.0.0 cb.lomark.cn
 0.0.0.0 reply.lomark.cn
 0.0.0.0 rm.lomark.cn
 0.0.0.0 p-cn.acxiom-online.com
@@ -25999,6 +26213,7 @@
 0.0.0.0 bds.snssdk.com
 0.0.0.0 cdn-adn-https-share.rayjump.com
 0.0.0.0 da.anythinktech.com
+0.0.0.0 gd-stats.jpush.cn
 0.0.0.0 imp-toutiao-data.37.com.cn
 0.0.0.0 impression.appsflyer.com
 0.0.0.0 ios.bugly.qq.com
@@ -26055,6 +26270,7 @@
 0.0.0.0 trc-yjp.taboola.com
 0.0.0.0 trk.taboola.com
 0.0.0.0 us-match.taboola.com
+0.0.0.0 us-trc.taboola.com
 0.0.0.0 us-trc-events.taboola.com
 0.0.0.0 us-trc-f.taboola.com
 0.0.0.0 us-vid-events.taboola.com
@@ -26085,10 +26301,12 @@
 0.0.0.0 8cayga.vsohu.admaster.com.cn
 0.0.0.0 8cbbwu.vsohu.admaster.com.cn
 0.0.0.0 8cc6au.viqiyi.admaster.com.cn
+0.0.0.0 8cc6bu.viqiyi.admaster.com.cn
 0.0.0.0 8ccxfa.viqiyi.admaster.com.cn
 0.0.0.0 8cd9gu.viqiyi.admaster.com.cn
 0.0.0.0 8ce0zu.viqiyi.admaster.com.cn
 0.0.0.0 8ceivu.vsohu.admaster.com.cn
+0.0.0.0 8cf27a.viqiyi.admaster.com.cn
 0.0.0.0 8cf3ha.vsohu.admaster.com.cn
 0.0.0.0 8cffau.viqiyi.admaster.com.cn
 0.0.0.0 8cgzvu.viqiyi.admaster.com.cn
@@ -26096,6 +26314,7 @@
 0.0.0.0 8ci2nu.vyk.admaster.com.cn
 0.0.0.0 8ci46u.vyk.admaster.com.cn
 0.0.0.0 8cifgu.vyk.admaster.com.cn
+0.0.0.0 8cnvwu.viqiyi.admaster.com.cn
 0.0.0.0 8csbxu.vsohu.admaster.com.cn
 0.0.0.0 8csexa.vfs.admaster.com.cn
 0.0.0.0 8dcn5u.viqiyi.admaster.com.cn
@@ -26119,9 +26338,11 @@
 0.0.0.0 track.admaster.com.cn
 0.0.0.0 ty.viqiyi.admaster.com.cn
 0.0.0.0 ty.vletv.admaster.com.cn
+0.0.0.0 vfs.admaster.com.cn
 0.0.0.0 vspa.admaster.com.cn
 0.0.0.0 vtyqy.admaster.com.cn
 0.0.0.0 www.vyk.admaster.com.cn
+0.0.0.0 albtest.applovin.com
 0.0.0.0 a-support.applovin.com
 0.0.0.0 data.applovin.com
 0.0.0.0 dev-www.applovin.com
@@ -26132,6 +26353,7 @@
 0.0.0.0 nyjstage-msevent.applovin.com
 0.0.0.0 prod-a4.applovin.com
 0.0.0.0 stage-ms.applovin.com
+0.0.0.0 ue.applovin.com
 0.0.0.0 zn7zcrzms3zdyzvrobkdqdrphkvijejz-a.applovin.com
 0.0.0.0 s.tribalfusion.com
 0.0.0.0 events.tribalfusion.com
@@ -26154,6 +26376,7 @@
 0.0.0.0 jira.vlion.cn
 0.0.0.0 dsp.vlion.cn
 0.0.0.0 rta.vlion.cn
+0.0.0.0 dmp.vlion.cn
 0.0.0.0 v.vlion.cn
 0.0.0.0 c.vlion.cn
 0.0.0.0 n.vlion.cn
@@ -26180,6 +26403,7 @@
 0.0.0.0 adsz.wagbridge.taobao.alimama.com
 0.0.0.0 ad-sh-sz-zb.wagbridge.tanx.alimama.com
 0.0.0.0 adsh.wagbridge.1688.alimama.com
+0.0.0.0 pre3-ad.alimama.com
 0.0.0.0 adsz.wagbridge.1688.alimama.com
 0.0.0.0 pre-ad.alimama.com
 0.0.0.0 pre-adv.alimama.com
@@ -26188,7 +26412,9 @@
 0.0.0.0 adx.alimama.com
 0.0.0.0 adsh.wagbridge.tanx.alimama.com
 0.0.0.0 adsz.wagbridge.tmall.alimama.com
+0.0.0.0 pre2-ad.alimama.com
 0.0.0.0 tf.logview.alimama.com
+0.0.0.0 logview.uc.alimama.com
 0.0.0.0 ad.bayescom.com
 0.0.0.0 blink.bayescom.com
 0.0.0.0 jupiter.bayescom.com
@@ -26198,6 +26424,7 @@
 0.0.0.0 shuttle.bayescom.com
 0.0.0.0 cruiser.bayescom.cn
 0.0.0.0 ad.cacafly.com
+0.0.0.0 mrbs.cacafly.com
 0.0.0.0 rp3.cacafly.com
 0.0.0.0 nativeads.cacafly.com
 0.0.0.0 rp.cacafly.com
@@ -26207,6 +26434,7 @@
 0.0.0.0 lyncdiscover.cacafly.com
 0.0.0.0 flarefilter.cacafly.com
 0.0.0.0 apps.cacafly.com
+0.0.0.0 app.cacafly.com
 0.0.0.0 www.flarefilter.cacafly.com
 0.0.0.0 ad-verify.flurry.com
 0.0.0.0 ads-verify.flurry.com
@@ -26218,7 +26446,9 @@
 0.0.0.0 api-verify.flurry.com
 0.0.0.0 api.flurry.com
 0.0.0.0 app.flurry.com
+0.0.0.0 data-canary.flurry.com
 0.0.0.0 data-ipv6.flurry.com
+0.0.0.0 data-k8s.flurry.com
 0.0.0.0 data.real.flurry.com
 0.0.0.0 geo.flurry.com
 0.0.0.0 gw.flurry.com
@@ -26250,6 +26480,8 @@
 0.0.0.0 ads-ec.adaptv.advertising.com
 0.0.0.0 ads-eu.adaptv.advertising.com
 0.0.0.0 ads-wc.adaptv.advertising.com
+0.0.0.0 adserver-as.adtech.advertising.com
+0.0.0.0 adserver-eu.adtech.advertising.com
 0.0.0.0 adserver.adtech.advertising.com
 0.0.0.0 eu.event.cmp.advertising.com
 0.0.0.0 guce.advertising.com
@@ -26265,6 +26497,7 @@
 0.0.0.0 adeaz.com
 0.0.0.0 jira.adeaz.com
 0.0.0.0 www.adeaz.com
+0.0.0.0 hz.adeaz.com
 0.0.0.0 newsbee.adeaz.com
 0.0.0.0 touch.adeaz.com
 0.0.0.0 sx.adm.adeaz.com
@@ -26289,6 +26522,7 @@
 0.0.0.0 api.wx.my7v.com
 0.0.0.0 dc.api.my7v.com
 0.0.0.0 base.api.my7v.com
+0.0.0.0 ads.huan.tv
 0.0.0.0 amdc.m.taobao.com
 0.0.0.0 tclicon5.ifmis.huan.tv
 0.0.0.0 dreport.meituan.net
@@ -26297,6 +26531,7 @@
 0.0.0.0 met-badge.dreport.meituan.net
 0.0.0.0 mobile.dreport.meituan.net
 0.0.0.0 sniffer.dreport.meituan.net
+0.0.0.0 metrics-exit-ios.dreport.meituan.net
 0.0.0.0 prism-report-ddd.dreport.meituan.net
 0.0.0.0 route-stats.dreport.meituan.net
 0.0.0.0 api.ads.tvb.com
